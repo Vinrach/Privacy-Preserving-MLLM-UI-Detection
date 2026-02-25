@@ -1,0 +1,70 @@
+
+user
+Describe the radio button used for salutation in the system.
+HTML:
+Label:
+assistant
+<atlas-button _ngcontent-ng-c3727470925="" class="mr-2 mb-2" routerlinkactive="active" style="pointer-events: auto;" tabindex="0"><button atlasariatarget="button" class="btn btn-filled btn-primary text-size-button btn-rounded btn-with-icon" type="button"><!-- -->&lt;TEXT_016&gt;<!-- --></button></atlas-button>
+
+user
+What label text is used for the create portfolio option?
+HTML:
+Label:
+assistant
+<atlas-button _ngcontent-ng-c3727470925="" class="mr-2 mb-2" style="pointer-events: auto;" tabindex="0"><button atlasariatarget="button" class="btn btn-filled btn-primary-contrast text-size-button" type="button"><!-- -->&lt;TEXT_018&gt;<!-- --></button></atlas-button>
+
+user
+Explain how the username input is identified in the UI.
+HTML:
+Label:
+assistant
+The username input is identified by its label, which is "Username".
+
+user
+What is the ID of the radio button for male salutation?
+HTML:
+Label:
+assistant
+<atlas-button _ngcontent-ng-c3417230925="" class="mr-2 mb-2" routerlinkactive="active" style="pointer-events: auto;" tabindex="0"><button atlasariatarget="button" class="btn btn-filled btn-primary text-size-button btn-rounded btn-with-icon" type="button"><!-- -->&lt;TEXT_006&gt;<!-- --></button></atlas-button>
+
+user
+Describe the HTML structure of the Cancel Icon selector
+HTML:
+Label:
+assistant
+<atlas-button _ngcontent-ng-c3727470925="" class="mr-2 mb-2" routerlinkactive="active" style="pointer-events: auto;" tabindex="0"><button atlasariatarget="button" class="btn btn-filled btn-primary text-size-button" type="button"><!-- -->&lt;TEXT_016&gt;<!-- --></button></atlas-button>
+
+user
+What CSS selector is typically used for the Diverse salutation radio button?
+HTML:
+Label:
+assistant
+The CSS selector for the salutation radio button would be something like this: input[type="radio"][name="salutation"] { /* styles */ }. This selector targets all radio buttons with a type of "radio" and a name attribute that matches the name of the radio button you want to style.
+
+user
+Give an example of the Write messages here... input element used in the form.
+HTML:
+Label:
+assistant
+<atlas-button _ngcontent-ng-c3727470925="" class="mr-2 mb-2" routerlinkactive="active" style="pointer-events: auto;" tabindex="0"><button atlasariatarget="button" class="btn btn-filled btn-primary-contrast text-size-button" type="button"><!-- -->&lt;TEXT_016&gt;<!-- --></button></atlas-button>
+
+user
+What values are associated with the salutation radio input?
+HTML:
+Label:
+assistant
+The HTML element has a label attribute, which is used to associate text elements with their corresponding input elements. In this case, the label is "radio" and it is associated with the input element.
+
+user
+Explain the semantic meaning of the submit button.
+HTML:
+Label:
+assistant
+The "submit-button" element represents a button that can be selected from a set of options.
+
+user
+How is the salutation option implemented in the HTML form?
+HTML:
+Label:
+assistant
+The salutation option is implemented by using a radio button element with the label "Salutation" and an associated value attribute. The user can select one of the options provided, such as "Mr.", "Mrs.", or "Ms.". This selection will be sent to the server when the form is submitted.

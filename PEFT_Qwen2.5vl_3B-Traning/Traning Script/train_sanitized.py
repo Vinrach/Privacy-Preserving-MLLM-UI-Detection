@@ -195,10 +195,14 @@ def main():
         learning_rate=args.lr,
         weight_decay=0.01,
         warmup_ratio=0.1,
+        logging_strategy="steps",
         logging_steps=10,
-        save_steps=50,
-        save_total_limit=2,
-        fp16=True,
+        logging_first_step=True,
+        loggining_dir=str(args.output_dir / "logs"),
+        save_steps=200,
+        save_total_limit=8,
+        fp16=False,
+        bf16=True,
         gradient_checkpointing=True,
         deepspeed=None,
         ddp_find_unused_parameters=True,
@@ -206,6 +210,7 @@ def main():
         report_to=[],
         optim="adamw_torch",
         max_grad_norm=1.0,
+        disabled_tqdm=False,
     )
 
     trainer = CausalLossTrainer(
