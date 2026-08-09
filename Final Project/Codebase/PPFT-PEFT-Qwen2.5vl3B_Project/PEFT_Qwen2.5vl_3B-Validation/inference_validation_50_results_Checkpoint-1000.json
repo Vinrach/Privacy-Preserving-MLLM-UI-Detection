@@ -1,0 +1,151 @@
+{
+  "Label:\\n<label for=\\\"salutationMale\\\">\\n<input aria-invalid=\\\"\\\" id=\\\"salutationMale\\\" name=\\\"salutation\\\" tabindex=\\\"1\\\" type=\\\"radio\\\" value=\\\"MALE\\\"/>\\n<div class=\\\"toggle\\\">\\n<div class=\\\"inner-circle\\\"></div>\\n</div>\\n<div class=\\\"label-text\\\">\\n                                        Herr\\n                                    </div>\\n</label>\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "<|im_end|>\\n<|im_start|>assistant\\n\"\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<input aria-invalid=\\\\\" id=\\\"salutationFemale\\\" name=\\\"salutation\\\" tabindex=\\\"1\\\" type=\\\"radio\\\" value=\\\"FEMALE\\\"/>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "Label:\\n<label for=\\\"salutationFemale\\\">\\n<input aria-invalid=\\\"\\\" id=\\\"salutationFemale\\\" name=\\\"salutation\\\" tabindex=\\\"1\\\" type=\\\"radio\\\" value=\\\"FEMALE\\\"/>\\n<div class=\\\"toggle\\\">\\n<div class=\\\"inner-circle\\\"></div>\\n</div>\\n<div class=\\\"label-text\\\">\\n                                        Frau\\n                                    </div>\\n</label>\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<input aria-invalid=\\\\\" id=\\\"salutationDiverse\\\" name=\\\"salutation\\\" tabindex=\\\"1\\\" type=\\\"radio\\\" value=\\\"DIVERSE\\\"/>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "Label:\\n<label for=\\\"salutationDiverse\\\">\\n<input aria-invalid=\\\"\\\" id=\\\"salutationDiverse\\\" name=\\\"salutation\\\" tabindex=\\\"1\\\" type=\\\"radio\\\" value=\\\"DIVERSE\\\"/>\\n<div class=\\\"toggle\\\">\\n<div class=\\\"inner-circle\\\"></div>\\n</div>\\n<div class=\\\"label-text\\\">\\n                                        Divers\\n                                    </div>\\n</label>\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<input aria-invalid=\\\\\" autocomplete=\\\"off\\\" autofocus=\\\"\\\" class=\\\"pf-c-form-control\\\" id=\\\"firstname\\\" name=\\\"firstname\\\" placeholder=\\\" \\\" tabindex=\\\"2\\\" type=\\\"text\\\" value=\\\"\\\"/>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "Label:\\n<label class=\\\"pf-c-form__label pf-c-form__label-text\\\" for=\\\"firstname\\\">Vorname</label>\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<input aria-invalid=\\\\\" autocomplete=\\\"off\\\" class=\\\"pf-c-form-control\\\" id=\\\"lastname\\\" name=\\\"lastname\\\" placeholder=\\\" \\\" tabindex=\\\"3\\\" type=\\\"text\\\" value=\\\"\\\"/>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "Label:\\n<label class=\\\"pf-c-form__label pf-c-form__label-text\\\" for=\\\"lastname\\\">Nachname</label>\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button class=\\pf-c-button pf-m-primary\\\" id=\\\"accept-cookies\\\" style=\\\"": {
+    "dialog": {
+      "buttons": [
+        {
+          "text": "<TEXT_035>",
+          "type": "button"
+        }
+      ]
+    }
+  },
+  "Label:\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<input class=\\pf-c-button pf-m-primary pf-m-block btn-lg\\\" id=\\\"kc-login\\\" name=\\\"login\\\" tabindex=\\\"6\\\" type=\\\"submit\\\" value=\\\"Anmelden\\\"/>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<a href=\\https://www.syncpilot.com/de/legal-notice\\\" target=\\\"_blank\\\">Impressum</a>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<a href=\\https://www.syncpilot.com/de/priacy\\\" target=\\\"_blank\\\">Datenschutz</a>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<a href=\\https://www.syncpilot.com/de/company\\\" target=\\\"_blank\\\">Gender-Hinweis</a>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<a class=\\pf-c-dropdown__menu-item\\\" href=\\\"/auth/realms/syncpilott1/protocol/openid-connect/auth?client_id=lc-guest-client&amp": {
+    "action": "left_click",
+    "coordinate": [
+      18,
+      17
+    ]
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<a class=\\pf-c-button pf-m-primary atlas-outline\\\" href=\\\"https://www.syncpilot.com/de/priacy\\\" role=\\\"button\\\" target=\\\"_blank\\\" text=\\\"\\\" type=\\\"button\\\">\\n          Datenschutz\\n      </a>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<div aria-label=\\Sprachauswahl Deutsch\\\" id=\\\"kc-current-locale-link\\\" tabindex=\\\"0\\\">\\n<svg aria-hidden=\\\"true\\\" class=\\\"sp-show-password-icon\\\">\\n<use href=\\\"#icon-language\\\" xlink:href=\\\"#icon-visible\\\"></use>\\n</svg>\\n<div aria-hidden=\\\"true\\\" class=\\\"sp-language-code\\\">\\n                    Deutsch\\n                    </div>\\n</div>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<div class=\\toggle\\\">\\n<div class=\\\"inner-circle\\\"></div>\\n</div>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<svg aria-hidden=\\true\\\" class=\\\"sp-show-password-icon\\\">\\n<use href=\\\"#icon-language\\\" xlink:href=\\\"#icon-visible\\\"></use>\\n</svg>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<svg class=\\sp-hc-icon\\\" tabindex=\\\"0\\\">\\n<title>high-contrast</title>\\n<use href=\\\"#icon-kontrast\\\" xlink:href=\\\"#icon-kontrast\\\"></use>\\n</svg>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<input _ngcontent-ng-c3413033888=\\\\\" class=\\\"form-control ng-untouched ng-pristine ng-valid\\\" data-test-id=\\\"9ed954a2-fa9c-43df-9d70-ae22020bbe05\\\" maxlength=\\\"5000\\\" placeholder=\\\"Write message here...\\\" type=\\\"text\\\"/>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button aria-checked=\\false\\\" atlasariatarget=\\\"button\\\" class=\\\"btn btn-icon btn-filled btn-primary text-size-button btn-l\\\" role=\\\"switch\\\" type=\\\"button\\\"><atlas-icon _nghost-ng-c1795398280=\\\"\\\" aria-label=\\\"sidebar minimized\\\" class=\\\"icon icon-right icon-transform-flip-x size-s\\\" name=\\\"icon-right\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-right\\\" xlink:href=\\\"#icon-right\\\"></use></svg></atlas-icon></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button aria-label=\\\\\" atlasariatarget=\\\"button\\\" class=\\\"btn btn-icon btn-transparent btn-primary-contrast text-size-button btn-square btn-xxl\\\" type=\\\"button\\\"><atlas-icon _nghost-ng-c1795398280=\\\"\\\" class=\\\"icon icon-close icon-transform-none size-s\\\" name=\\\"icon-close\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-close\\\" xlink:href=\\\"#icon-close\\\"></use></svg></atlas-icon></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button aria-label=\\\\\" atlasariatarget=\\\"button\\\" class=\\\"btn btn-icon btn-success btn-primary text-size-button btn-circle btn-sm\\\" type=\\\"button\\\"><atlas-icon _ngcontent-ng-c3412581249=\\\"\\\" _nghost-ng-c1795398280=\\\"\\\" aria-label=\\\"Call\\\" class=\\\"icon icon-phone icon-transform-none size-s\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-phone\\\" xlink:href=\\\"#icon-phone\\\"></use></svg></atlas-icon></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button aria-label=\\\\\" atlasariatarget=\\\"button\\\" class=\\\"btn btn-icon btn-transparent btn-primary-contrast text-size-button btn-square btn-xxl\\\" type=\\\"button\\\"><atlas-badge _ngcontent-ng-c927410225=\\\"\\\" _nghost-ng-c1537669866=\\\"\\\" hidden=\\\"\\\"><div _ngcontent-ng-c1537669866=\\\"\\\" class=\\\"badge-icon-wrapper\\\"><div _ngcontent-ng-c1537669866=\\\"\\\" class=\\\"badge badge-error badge-icon-wrapper\\\"> 0 <!-- --><!-- --><!-- --><!-- --><!-- --></div><atlas-icon _ngcontent-ng-c927410225=\\\"\\\" _nghost-ng-c1795398280=\\\"\\\" aria-label=\\\"Chat\\\" class=\\\"icon icon-sms icon-transform-none size-l\\\" name=\\\"icon-sms\\\" position=\\\"outside-badge\\\" size=\\\"l\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-sms\\\" xlink:href=\\\"#icon-sms\\\"></use></svg></atlas-icon></div></atlas-badge><atlas-icon _ngcontent-ng-c927410225=\\\"\\\" _nghost-ng-c1795398280=\\\"\\\" aria-label=\\\"Chat\\\" class=\\\"icon icon-sms icon-transform-none size-l\\\" name=\\\"icon-sms\\\" size=\\\"l\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-sms\\\" xlink:href=\\\"#icon-sms\\\"></use></svg></atlas-icon></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button aria-label=\\\\\" atlasariatarget=\\\"button\\\" class=\\\"btn btn-icon btn-transparent btn-surface-contrast text-size-button btn-square btn-xl\\\" type=\\\"button\\\"><atlas-icon _ngcontent-ng-c1945398553=\\\"\\\" _nghost-ng-c1795398280=\\\"\\\" aria-label=\\\"Accessibility options\\\" class=\\\"icon icon-accessibility icon-transform-none size-m\\\" name=\\\"icon-accessibility\\\" size=\\\"m\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-accessibility\\\" xlink:href=\\\"#icon-accessibility\\\"></use></svg></atlas-icon></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button aria-label=\\\\\" atlasariatarget=\\\"button\\\" class=\\\"btn btn-icon btn-transparent btn-surface-contrast text-size-button btn-square btn-xl\\\" type=\\\"button\\\"><atlas-badge _ngcontent-ng-c3667106=\\\"\\\" _nghost-ng-c1537669866=\\\"\\\" class=\\\"language-badge\\\" color=\\\"primary\\\"><div _ngcontent-ng-c1537669866=\\\"\\\" class=\\\"badge-icon-wrapper\\\"><div _ngcontent-ng-c1537669866=\\\"\\\" class=\\\"badge badge-primary badge-icon-wrapper double-digit\\\">EN <!-- --><!-- --></div><atlas-icon _ngcontent-ng-c3667106=\\\"\\\" _nghost-ng-c1795398280=\\\"\\\" aria-label=\\\"Language selection\\\" class=\\\"icon icon-language icon-transform-none size-m\\\" name=\\\"icon-language\\\" position=\\\"outside-badge\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-language\\\" xlink:href=\\\"#icon-language\\\"></use></svg></atlas-icon></div></atlas-badge></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button aria-label=\\\\\" atlasariatarget=\\\"button\\\" class=\\\"btn btn-icon btn-transparent btn-surface-contrast text-size-button btn-square btn-xl\\\" type=\\\"button\\\"><atlas-icon _ngcontent-ng-c1303347547=\\\"\\\" _nghost-ng-c1795398280=\\\"\\\" aria-label=\\\"Log Out\\\" class=\\\"icon icon-logout icon-transform-none size-m\\\" name=\\\"icon-logout\\\" size=\\\"m\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-logout\\\" xlink:href=\\\"#icon-logout\\\"></use></svg></atlas-icon></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button aria-label=\\\\\" atlasariatarget=\\\"button\\\" class=\\\"btn btn-icon btn-transparent btn-surface-contrast-60 text-size-button btn-xl\\\" type=\\\"button\\\"><atlas-icon _ngcontent-ng-c3991249434=\\\"\\\" _nghost-ng-c1795398280=\\\"\\\" aria-label=\\\"Close dialog\\\" class=\\\"icon icon-close icon-transform-none size-s\\\" name=\\\"icon-close\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-close\\\" xlink:href=\\\"#icon-close\\\"></use></svg></atlas-icon></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button atlasariatarget=\\button\\\" class=\\\"btn btn-outline btn-surface-contrast text-size-button\\\" type=\\\"button\\\"><!-- -->Cancel<!-- --></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<button aria-label=\\\\\" atlasariatarget=\\\"button\\\" class=\\\"btn btn-icon btn-transparent btn-primary text-size-button btn-xxl\\\" type=\\\"button\\\"><atlas-icon _nghost-ng-c1795398280=\\\"\\\" aria-label=\\\"Close menu\\\" class=\\\"icon icon-close icon-transform-none size-m\\\" color=\\\"primary-light\\\" name=\\\"icon-close\\\" size=\\\"m\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-close\\\" xlink:href=\\\"#icon-close\\\"></use></svg></atlas-icon></button>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<div aria-selected=\\true\\\" class=\\\"tab-container\\\" role=\\\"tab\\\" tabindex=\\\"0\\\"><atlas-icon _ngcontent-ng-c927410225=\\\"\\\" _nghost-ng-c1795398280=\\\"\\\" class=\\\"icon icon-sms icon-transform-none size-l\\\" name=\\\"icon-sms\\\" size=\\\"l\\\"><svg _ngcontent-ng-c1795398280=\\\"\\\"><!-- --><use _ngcontent-ng-c1795398280=\\\"\\\" href=\\\"#icon-sms\\\" xlink:href=\\\"#icon-sms\\\"></use></svg></atlas-icon><h3 _ngcontent-ng-c927410225=\\\"\\\"> Chat </h3></div>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  },
+  "\"<|im_start|>user\\n\"\n\"Given the following HTML input element and its label, extract semantic element information.\\n\\n\"\n\"HTML:\\n<div _ngcontent-ng-c3413033888=\\\\\" aria-label=\\\"No messages\\\" class=\\\"scroll-container\\\" data-test-id=\\\"3023af04-f00d-450f-8ae2-57d1deb9f767\\\" role=\\\"application\\\" tabindex=\\\"0\\\"><!-- --><div _ngcontent-ng-c3413033888=\\\"\\\" class=\\\"text-center text-size-sm ng-star-inserted\\\"> No messages </div><!-- --></div>\\n\\n\"\"": {
+    "error": "Missing query text",
+    "raw_response": ""
+  }
+}

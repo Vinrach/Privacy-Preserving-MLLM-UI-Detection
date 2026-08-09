@@ -1,0 +1,10 @@
+Describe the radio button used for salutation in the system.
+What label text is used for the create portfolio option?
+Explain how the username input is identified in the UI.
+What is the ID of the radio button for male salutation?
+Describe the HTML structure of the Cancel icon selector.
+What CSS selector is typically used for the Diverse salutation radio button?
+Give an example of the Write messages here... input element used in the form.
+What values are associated with the salutation radio input?
+Explain the semantic meaning of the submit button.
+How is the link option implemented in the HTML form?

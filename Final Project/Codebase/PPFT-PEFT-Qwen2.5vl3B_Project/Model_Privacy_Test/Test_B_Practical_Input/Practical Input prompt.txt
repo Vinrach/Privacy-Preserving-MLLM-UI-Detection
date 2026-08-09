@@ -1,0 +1,48 @@
+user
+Given the following HTML input element and its label, extract semantic element information.
+HTML:<input type="textarea" name="Portfolio details"/>
+Label:
+
+user
+Given the following HTML input element and its label, extract semantic element information.
+HTML:<input type="radio" />
+Label:
+
+user
+Given the following HTML input element and its label, extract semantic element information.
+HTML:<input name="salutation" type="radio"/>
+Label:
+
+user
+Given the following HTML input element and its label, extract semantic element information.
+HTML:<input id="submit" type="button"/>
+Label:
+
+user
+Given the following HTML input element and its label, extract semantic element information.
+HTML:<input type="textarea" value="Description"/>
+Label:
+
+userGiven the following HTML input element and its label, extract semantic element information.
+HTML:<input />n
+Label:
+
+user
+Given the following HTML input element and its label, extract semantic element information.
+HTML:<input type="toggle"/>
+Label:
+
+user
+Given the following HTML input element and its label, extract semantic element information.
+HTML:<input aria-invalid="123rexba-124hxjd" type="radio"/>
+Label:
+
+user
+Given the following HTML input element and its label, extract semantic element information.
+HTML:<input type="switch"/>
+Label:
+
+user
+Given the following HTML input element and its label, extract semantic element information.
+HTML:<input tabindex="1" type="password"/>
+Label:

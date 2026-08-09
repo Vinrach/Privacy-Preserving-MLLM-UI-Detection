@@ -1,0 +1,4058 @@
+[
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “SYNCPILOT“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-362",
+      "object": "chat.completion",
+      "created": 1765818138,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"SYNCPILOT\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 34,
+        "total_tokens": 1364
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element \"sign in to your account“ or not? if yes, Respond only in the following JSON format: {\"elements\": [{\"type\": \"...\", \"text\": \"...\"}]}, if not found reply with \"no such element found.",
+    "output": {
+      "id": "chatcmpl-627",
+      "object": "chat.completion",
+      "created": 1765818153,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Sign In\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 22,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “Username or email“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-721",
+      "object": "chat.completion",
+      "created": 1765818168,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Username or email\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 34,
+        "total_tokens": 1364
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “Password“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-497",
+      "object": "chat.completion",
+      "created": 1765818183,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Password\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 32,
+        "total_tokens": 1360
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “Sign In“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-173",
+      "object": "chat.completion",
+      "created": 1765818198,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Sign In\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 33,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “Eye Icon“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-485",
+      "object": "chat.completion",
+      "created": 1765818212,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"Eye Icon\", \"text\": \"👁️\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 23,
+        "total_tokens": 1352
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “Legal notice“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-865",
+      "object": "chat.completion",
+      "created": 1765818227,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"link\", \"text\": \"Legal notice\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 22,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “Data privacy“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-413",
+      "object": "chat.completion",
+      "created": 1765818241,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"Data privacy\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 20,
+        "total_tokens": 1349
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “Gender note“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-160",
+      "object": "chat.completion",
+      "created": 1765818255,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"Gender note\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 22,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_Languageselection1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “world symbol EN Icon“ language selection dropdown menu or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-579",
+      "object": "chat.completion",
+      "created": 1765818270,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"language selection dropdown menu\",\n      \"text\": \"EN\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1335,
+        "completion_tokens": 35,
+        "total_tokens": 1370
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_Languageselection1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “Deutsch“ world symbol EN Icon language selection dropdown menu or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-920",
+      "object": "chat.completion",
+      "created": 1765818285,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"language selection dropdown menu\",\n      \"text\": \"Deutsch\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1337,
+        "completion_tokens": 36,
+        "total_tokens": 1373
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_Languageselection2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “English“ world symbol EN Icon language selection dropdown menu or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-504",
+      "object": "chat.completion",
+      "created": 1765818300,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"language selection dropdown menu\",\n      \"text\": \"English\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1336,
+        "completion_tokens": 35,
+        "total_tokens": 1371
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_LoginPage\\Loginpage_noinputdata_LC5.50.png",
+    "prompt": "Above attached screenshot is an image of a website’s login page and i want you analyse the attached screenshot and let me know if you find clickable element “High contrast Icon“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-670",
+      "object": "chat.completion",
+      "created": 1765818315,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"icon\",\n      \"text\": \"High contrast Icon\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 34,
+        "total_tokens": 1364
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Participants\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-190",
+      "object": "chat.completion",
+      "created": 1765818323,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"Participants\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 21,
+        "total_tokens": 1349
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Chat“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-12",
+      "object": "chat.completion",
+      "created": 1765818332,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Chat\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 21,
+        "total_tokens": 1349
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_nochat_no_portfolios_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Write message here...“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-85",
+      "object": "chat.completion",
+      "created": 1765818340,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"input\", \"text\": \"Write message here...\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1382,
+        "completion_tokens": 22,
+        "total_tokens": 1404
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_nochat_no_portfolios_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Send Icon“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-909",
+      "object": "chat.completion",
+      "created": 1765818348,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 5,
+        "total_tokens": 1385
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Invite“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-393",
+      "object": "chat.completion",
+      "created": 1765818357,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Invite\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 21,
+        "total_tokens": 1349
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Call Symbol icon“ in green color or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-901",
+      "object": "chat.completion",
+      "created": 1765818365,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1333,
+        "completion_tokens": 5,
+        "total_tokens": 1338
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Imprint“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-774",
+      "object": "chat.completion",
+      "created": 1765818373,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"Imprint\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 22,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Data privacy“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-746",
+      "object": "chat.completion",
+      "created": 1765818382,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"link\", \"text\": \"Data Privacy\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 22,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Create portfolio“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-782",
+      "object": "chat.completion",
+      "created": 1765818390,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Create portfolio\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 22,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Pass on portfolio“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-460",
+      "object": "chat.completion",
+      "created": 1765818398,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 5,
+        "total_tokens": 1335
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Archive“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-663",
+      "object": "chat.completion",
+      "created": 1765818406,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found."
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 6,
+        "total_tokens": 1334
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Search“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-182",
+      "object": "chat.completion",
+      "created": 1765818415,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"search\", \"text\": \"Search\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 21,
+        "total_tokens": 1349
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Grid“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"so such element found\".",
+    "output": {
+      "id": "chatcmpl-854",
+      "object": "chat.completion",
+      "created": 1765818423,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "so such element found."
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 6,
+        "total_tokens": 1334
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “<“ Icon or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"so such element found\".",
+    "output": {
+      "id": "chatcmpl-664",
+      "object": "chat.completion",
+      "created": 1765818431,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "so such element found."
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 6,
+        "total_tokens": 1335
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Notification bell Icon“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-36",
+      "object": "chat.completion",
+      "created": 1765818439,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 5,
+        "total_tokens": 1335
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “question mark Icon“ for help or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-274",
+      "object": "chat.completion",
+      "created": 1765818447,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"question mark icon\",\n      \"text\": \"no such element found\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 37,
+        "total_tokens": 1369
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Accessibility Icon“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-937",
+      "object": "chat.completion",
+      "created": 1765818455,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 5,
+        "total_tokens": 1334
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “World Icon EN Icon“ for language selection or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-94",
+      "object": "chat.completion",
+      "created": 1765818463,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1334,
+        "completion_tokens": 5,
+        "total_tokens": 1339
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Noportfolio_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “T7 Icon“ for profile or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-888",
+      "object": "chat.completion",
+      "created": 1765818471,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found."
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 6,
+        "total_tokens": 1338
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_invitepage_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Invite participant page and i want you analyse the attached screenshot and let me know if you find clickable element “Invite participant“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-483",
+      "object": "chat.completion",
+      "created": 1765818479,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Send invitation\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_invitepage_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Invite participant page and i want you analyse the attached screenshot and let me know if you find clickable element “Automatic join“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-492",
+      "object": "chat.completion",
+      "created": 1765818488,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"checkbox\", \"text\": \"Automatic join\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_invitepage_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Invite participant page and i want you analyse the attached screenshot and let me know if you find clickable element “Copy link“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-609",
+      "object": "chat.completion",
+      "created": 1765818496,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Copy link\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_invitepage_addEmail2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Invite participant page and i want you analyse the attached screenshot and let me know if you find clickable element \"Enter email address or phone number“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-180",
+      "object": "chat.completion",
+      "created": 1765818505,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"input\", \"text\": \"Enter email addresses or phone numbers\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1385,
+        "completion_tokens": 24,
+        "total_tokens": 1409
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_invitepage_addEmail2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Invite participant page and i want you analyse the attached screenshot and let me know if you find clickable element “Send invitation“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-307",
+      "object": "chat.completion",
+      "created": 1765818514,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Send invitation\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 33,
+        "total_tokens": 1414
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_invitepage_addEmail2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Invite participant page and i want you analyse the attached screenshot and let me know if you find clickable element “ X “  cancel icon or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-144",
+      "object": "chat.completion",
+      "created": 1765818522,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"cancel icon\", \"text\": \"X\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1383,
+        "completion_tokens": 20,
+        "total_tokens": 1403
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\createportfolio_withoutdata_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s create new portfolio page and i want you analyse the attached screenshot and let me know if you find clickable element “Create new portfolio“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-457",
+      "object": "chat.completion",
+      "created": 1765818531,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Create portfolio\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 33,
+        "total_tokens": 1365
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\createportfolio_withoutdata_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s create new portfolio page and i want you analyse the attached screenshot and let me know if you find clickable element “Portfolio name“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-584",
+      "object": "chat.completion",
+      "created": 1765818540,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Portfolio name\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1331,
+        "completion_tokens": 33,
+        "total_tokens": 1364
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\createportfolio_withoutdata_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s create new portfolio page and i want you analyse the attached screenshot and let me know if you find clickable element “Enter notes here...“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-217",
+      "object": "chat.completion",
+      "created": 1765818549,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"textarea\",\n      \"text\": \"Enter notes here...\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1333,
+        "completion_tokens": 34,
+        "total_tokens": 1367
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\createportfolio_withoutdata_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s create new portfolio page and i want you analyse the attached screenshot and let me know if you find clickable element “Cancel“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-874",
+      "object": "chat.completion",
+      "created": 1765818557,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Cancel\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 32,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\createportfolio_withdata_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s create new portfolio page and i want you analyse the attached screenshot and let me know if you find clickable element “Create portfolio“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-358",
+      "object": "chat.completion",
+      "created": 1765818566,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Create portfolio\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1331,
+        "completion_tokens": 33,
+        "total_tokens": 1364
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\createportfolio_withdata_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s create new portfolio page and i want you analyse the attached screenshot and let me know if you find clickable element “X“ cancel icon or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-151",
+      "object": "chat.completion",
+      "created": 1765818574,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Cancel\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 19,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_notification_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Participants waiting“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-18",
+      "object": "chat.completion",
+      "created": 1765818583,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Participants waiting\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 33,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Accessibilitybutoon_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “High contrast“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-856",
+      "object": "chat.completion",
+      "created": 1765818592,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"High contrast\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 20,
+        "total_tokens": 1400
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Accessibilitybutoon_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Text“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-494",
+      "object": "chat.completion",
+      "created": 1765818601,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[\n    {\n        \"type\": \"text\",\n        \"text\": \"test\"\n    },\n    {\n        \"type\": \"text\",\n        \"text\": \"test_heute\"\n    }\n]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 45,
+        "total_tokens": 1424
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Accessibilitybutoon_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Report barrier\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-766",
+      "object": "chat.completion",
+      "created": 1765818609,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Report barrier\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 22,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Language_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “DE\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"so such element found\".",
+    "output": {
+      "id": "chatcmpl-806",
+      "object": "chat.completion",
+      "created": 1765818617,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"dropdown\", \"text\": \"DE\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 21,
+        "total_tokens": 1349
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Language_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “EN\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"so such element found\".",
+    "output": {
+      "id": "chatcmpl-42",
+      "object": "chat.completion",
+      "created": 1765818626,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"language\", \"text\": \"EN\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 21,
+        "total_tokens": 1349
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_profilebutton_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Tester 7\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-550",
+      "object": "chat.completion",
+      "created": 1765818634,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"dropdown\", \"text\": \"Tester 7\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 21,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_profilebutton_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Administration\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-536",
+      "object": "chat.completion",
+      "created": 1765818643,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"dropdown\",\n      \"text\": \"Administration\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 32,
+        "total_tokens": 1411
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_profilebutton_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Switch profile\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-887",
+      "object": "chat.completion",
+      "created": 1765818652,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Switch profile\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 20,
+        "total_tokens": 1400
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_profilebutton_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Available\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-905",
+      "object": "chat.completion",
+      "created": 1765818660,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"Available\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 21,
+        "total_tokens": 1400
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_profilebutton_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Not available\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-239",
+      "object": "chat.completion",
+      "created": 1765818669,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"dropdown\", \"text\": \"Not available\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 20,
+        "total_tokens": 1400
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_profilebutton_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Log out\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-891",
+      "object": "chat.completion",
+      "created": 1765818677,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Log out\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 22,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_portfoliostatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Status\" dropdown menu or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-17",
+      "object": "chat.completion",
+      "created": 1765818686,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"dropdown\",\n      \"text\": \"Status\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 32,
+        "total_tokens": 1413
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_portfoliostatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “created\" dropdown menu or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-387",
+      "object": "chat.completion",
+      "created": 1765818695,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"dropdown\",\n      \"text\": \"created\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 32,
+        "total_tokens": 1413
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_portfolioa_ctions_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “...\" under actions or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-649",
+      "object": "chat.completion",
+      "created": 1765818704,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"dropdown\",\n      \"text\": \"Actions\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 32,
+        "total_tokens": 1413
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_portfolioa_ctions_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Open\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-92",
+      "object": "chat.completion",
+      "created": 1765818712,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Open\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 19,
+        "total_tokens": 1398
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_portfolioa_ctions_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Details\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-724",
+      "object": "chat.completion",
+      "created": 1765818720,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Details\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 19,
+        "total_tokens": 1398
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_portfolioa_ctions_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Edit\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-405",
+      "object": "chat.completion",
+      "created": 1765818729,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Edit\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 19,
+        "total_tokens": 1398
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_portfolioa_ctions_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Delete\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-707",
+      "object": "chat.completion",
+      "created": 1765818737,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Delete\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 32,
+        "total_tokens": 1411
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_search_Portfolio1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Pass on portfolio\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-934",
+      "object": "chat.completion",
+      "created": 1765818746,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Pass on portfolio\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 21,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “created\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-558",
+      "object": "chat.completion",
+      "created": 1765818754,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[\n    {\n        \"type\": \"text\",\n        \"text\": \"created\"\n    }\n]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 25,
+        "total_tokens": 1353
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “completed\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-551",
+      "object": "chat.completion",
+      "created": 1765818763,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"completed\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 19,
+        "total_tokens": 1347
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “manual signature client\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-486",
+      "object": "chat.completion",
+      "created": 1765818771,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"manual signature client\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 34,
+        "total_tokens": 1364
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “deferred\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-827",
+      "object": "chat.completion",
+      "created": 1765818779,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"deferred\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 20,
+        "total_tokens": 1349
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “TestPortfolio1\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-298",
+      "object": "chat.completion",
+      "created": 1765818788,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"TestPortfolio1\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 21,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “TestPortfolio2\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-362",
+      "object": "chat.completion",
+      "created": 1765818796,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"TestPortfolio2\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 21,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “TestPortfolio3\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-790",
+      "object": "chat.completion",
+      "created": 1765818805,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"TestPortfolio3\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 23,
+        "total_tokens": 1353
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “TestPortfolio4\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-196",
+      "object": "chat.completion",
+      "created": 1765818813,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"TestPortfolio4\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 23,
+        "total_tokens": 1353
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Portfolio name\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-363",
+      "object": "chat.completion",
+      "created": 1765818822,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Portfolio name\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 33,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Status\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-711",
+      "object": "chat.completion",
+      "created": 1765818830,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Status\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 32,
+        "total_tokens": 1360
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Created on\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-674",
+      "object": "chat.completion",
+      "created": 1765818839,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Created on\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 33,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Hompepage_Normal_PortfolioStatus_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Actions\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-675",
+      "object": "chat.completion",
+      "created": 1765818847,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Actions\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 32,
+        "total_tokens": 1360
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio_EditName_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Edit portfolio\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-604",
+      "object": "chat.completion",
+      "created": 1765818856,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Edit portfolio\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 33,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio_EditName_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Portfolio name\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-89",
+      "object": "chat.completion",
+      "created": 1765818865,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Portfolio name\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 33,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio_EditName_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Cancel\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-273",
+      "object": "chat.completion",
+      "created": 1765818873,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Cancel\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 32,
+        "total_tokens": 1360
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio_EditName_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Save\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-812",
+      "object": "chat.completion",
+      "created": 1765818882,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Save\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 32,
+        "total_tokens": 1360
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio_EditName_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “X\" cancel Icon or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-151",
+      "object": "chat.completion",
+      "created": 1765818891,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Cancel\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 32,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Normal_Archive_actions_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Restore\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-891",
+      "object": "chat.completion",
+      "created": 1765818899,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Restore\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 21,
+        "total_tokens": 1349
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_GuestPermission_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Clara Muller\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-136",
+      "object": "chat.completion",
+      "created": 1765818907,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"Clara Muller\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1331,
+        "completion_tokens": 24,
+        "total_tokens": 1355
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_GuestPermission_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Right Icon\" near clara muller or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-148",
+      "object": "chat.completion",
+      "created": 1765818916,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found."
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1335,
+        "completion_tokens": 6,
+        "total_tokens": 1341
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_GuestPermission_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Cross Icon\" near clara muller or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-201",
+      "object": "chat.completion",
+      "created": 1765818925,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"Cross Icon\", \"text\": \"×\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1335,
+        "completion_tokens": 22,
+        "total_tokens": 1357
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_GuestKickout_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Right Icon\" near Remove participants or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-360",
+      "object": "chat.completion",
+      "created": 1765818934,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"Right Icon\",\n      \"text\": \"Remove participant?\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1383,
+        "completion_tokens": 34,
+        "total_tokens": 1417
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_GuestKickout_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Cross Icon\" near Remove participants or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-659",
+      "object": "chat.completion",
+      "created": 1765818942,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"Cross Icon\",\n      \"text\": \"Remove participant?\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1383,
+        "completion_tokens": 34,
+        "total_tokens": 1417
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_GuestPermission2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “John Dev\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-447",
+      "object": "chat.completion",
+      "created": 1765818951,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"John Dev\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 22,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_GuestPermission2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Right Icon\" near John Dev or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-767",
+      "object": "chat.completion",
+      "created": 1765818959,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "no such element found."
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 6,
+        "total_tokens": 1338
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_GuestPermission2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Cross Icon\" near John Dev or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-414",
+      "object": "chat.completion",
+      "created": 1765818967,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"Cross Icon\", \"text\": \"×\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 22,
+        "total_tokens": 1354
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Guest2Kickout_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Right Icon\" near Remove participants or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-501",
+      "object": "chat.completion",
+      "created": 1765818976,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"Right Icon\", \"text\": \"Right Icon near Remove participants\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 26,
+        "total_tokens": 1358
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Guest2Kickout_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Cross Icon\" near Remove participants or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-633",
+      "object": "chat.completion",
+      "created": 1765818984,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"Cross Icon\",\n      \"text\": \"Remove participant?\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 34,
+        "total_tokens": 1366
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_chats&grid_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Sort by\"  or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-849",
+      "object": "chat.completion",
+      "created": 1765818993,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Sort by\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 22,
+        "total_tokens": 1352
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_grid_sortby_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Name\"  or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-31",
+      "object": "chat.completion",
+      "created": 1765819001,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"dropdown\", \"text\": \"Name\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 21,
+        "total_tokens": 1350
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_grid_sortby_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Status\"  or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-463",
+      "object": "chat.completion",
+      "created": 1765819009,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"Status\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 21,
+        "total_tokens": 1350
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_grid_sortby_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Last updatte\"  or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-255",
+      "object": "chat.completion",
+      "created": 1765819018,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Last update\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 33,
+        "total_tokens": 1365
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_grid_sortby_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Created on\"  or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-897",
+      "object": "chat.completion",
+      "created": 1765819027,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Created on\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 33,
+        "total_tokens": 1363
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_grid_sortby_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Sort ascending\"  or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-523",
+      "object": "chat.completion",
+      "created": 1765819035,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Sort ascending\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 33,
+        "total_tokens": 1363
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_grid_sortby_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Sort descending\"  or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-492",
+      "object": "chat.completion",
+      "created": 1765819044,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Sort descending\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 33,
+        "total_tokens": 1363
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Search recipient\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-431",
+      "object": "chat.completion",
+      "created": 1765819052,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Search recipient\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 33,
+        "total_tokens": 1413
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “100 Consultant (consultant.pool.100)\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-782",
+      "object": "chat.completion",
+      "created": 1765819061,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"radio\", \"text\": \"100 Consultant (consultant.pool.100)\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1390,
+        "completion_tokens": 33,
+        "total_tokens": 1423
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “101 Consultant (consultant.pool.101)\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-853",
+      "object": "chat.completion",
+      "created": 1765819070,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"101 Consultant (consultant.pool.101)\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1390,
+        "completion_tokens": 31,
+        "total_tokens": 1421
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “102 Consultant (consultant.pool.102)\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-65",
+      "object": "chat.completion",
+      "created": 1765819079,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"radio\", \"text\": \"102 Consultant (consultant.pool.102)\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1390,
+        "completion_tokens": 33,
+        "total_tokens": 1423
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Search\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-229",
+      "object": "chat.completion",
+      "created": 1765819088,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Search recipient\"\n    },\n    {\n      \"type\": \"input\",\n      \"text\": \"Search\"\n    },\n    {\n      \"type\": \"button\",\n      \"text\": \"Transfer\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 69,
+        "total_tokens": 1448
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “All\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-388",
+      "object": "chat.completion",
+      "created": 1765819097,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"All\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 32,
+        "total_tokens": 1411
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “TestPortfolio1\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-346",
+      "object": "chat.completion",
+      "created": 1765819105,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"checkbox\", \"text\": \"TestPortfolio1\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 21,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “TestPortfolio2\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-958",
+      "object": "chat.completion",
+      "created": 1765819114,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"checkbox\", \"text\": \"TestPortfolio2\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 21,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “TestPortfolio3\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-615",
+      "object": "chat.completion",
+      "created": 1765819122,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"checkbox\", \"text\": \"TestPortfolio3\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 21,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Cancel\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-935",
+      "object": "chat.completion",
+      "created": 1765819131,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Cancel\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 19,
+        "total_tokens": 1398
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Transfer\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-555",
+      "object": "chat.completion",
+      "created": 1765819139,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Transfer\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 32,
+        "total_tokens": 1411
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “X\" cancel Icon or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-954",
+      "object": "chat.completion",
+      "created": 1765819148,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Cancel\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 19,
+        "total_tokens": 1400
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio1_created_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Enter notes here...\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-285",
+      "object": "chat.completion",
+      "created": 1765819157,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"textarea\",\n      \"text\": \"Enter notes here...\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 34,
+        "total_tokens": 1364
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio1_created_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Done\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-802",
+      "object": "chat.completion",
+      "created": 1765819165,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Done\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 32,
+        "total_tokens": 1360
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio1_created_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “X\" cancel Icon or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-928",
+      "object": "chat.completion",
+      "created": 1765819174,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"cancel icon\",\n      \"text\": \"X\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 33,
+        "total_tokens": 1363
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio1_created_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Created\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-65",
+      "object": "chat.completion",
+      "created": 1765819183,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Created\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 32,
+        "total_tokens": 1360
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_portfolio2_completed1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “state changed completed\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-166",
+      "object": "chat.completion",
+      "created": 1765819191,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"State changed completed\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 21,
+        "total_tokens": 1351
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_portfolio2_completed2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Restored\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-16",
+      "object": "chat.completion",
+      "created": 1765819200,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Restored\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 33,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio3_signature_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “state changed manual signature client\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-651",
+      "object": "chat.completion",
+      "created": 1765819208,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"State changed manual signature client\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 36,
+        "total_tokens": 1368
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio4_deffered_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “state changed deferred\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-156",
+      "object": "chat.completion",
+      "created": 1765819217,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"State changed deferred\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 21,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Screenshare\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-386",
+      "object": "chat.completion",
+      "created": 1765819225,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Screenshare\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Sending Email\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-433",
+      "object": "chat.completion",
+      "created": 1765819234,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Sending Email\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Share Documents\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-631",
+      "object": "chat.completion",
+      "created": 1765819242,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Share Documents\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Slideshow\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-844",
+      "object": "chat.completion",
+      "created": 1765819251,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"Slideshow\",\n      \"text\": \"Slideshow\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 34,
+        "total_tokens": 1415
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Tickets\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-128",
+      "object": "chat.completion",
+      "created": 1765819259,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Tickets\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 19,
+        "total_tokens": 1399
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Videoplayer\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-2",
+      "object": "chat.completion",
+      "created": 1765819268,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"Videoplayer\", \"text\": \"Videoplayer\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1382,
+        "completion_tokens": 23,
+        "total_tokens": 1405
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Whiteboard\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-643",
+      "object": "chat.completion",
+      "created": 1765819277,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Whiteboard\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 33,
+        "total_tokens": 1414
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “New element\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-824",
+      "object": "chat.completion",
+      "created": 1765819285,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"New element\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Share documents\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-557",
+      "object": "chat.completion",
+      "created": 1765819294,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Share documents\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Testdocument_one_page\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-588",
+      "object": "chat.completion",
+      "created": 1765819302,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"document\",\n      \"text\": \"Testdocument_one_page\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 35,
+        "total_tokens": 1367
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “July\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-454",
+      "object": "chat.completion",
+      "created": 1765819311,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"July\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 19,
+        "total_tokens": 1348
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “June\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-189",
+      "object": "chat.completion",
+      "created": 1765819319,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"June\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 19,
+        "total_tokens": 1348
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Testdocument_multi_page\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-388",
+      "object": "chat.completion",
+      "created": 1765819328,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"document\", \"text\": \"Testdocument_multi_page\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1332,
+        "completion_tokens": 22,
+        "total_tokens": 1354
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_UploadcustomerDoc2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Browse Files\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-63",
+      "object": "chat.completion",
+      "created": 1765819337,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Browse Files\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 33,
+        "total_tokens": 1414
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_UploadcustomerDoc2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Cancel\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-939",
+      "object": "chat.completion",
+      "created": 1765819345,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Cancel\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 19,
+        "total_tokens": 1399
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_UploadcustomerDoc2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Upload\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-787",
+      "object": "chat.completion",
+      "created": 1765819354,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Upload\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 32,
+        "total_tokens": 1412
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_UploadcustomerDoc2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “X\" cancel Icon or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-246",
+      "object": "chat.completion",
+      "created": 1765819363,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Cancel\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 19,
+        "total_tokens": 1400
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage2_grid_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Upload a new customer document here\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-291",
+      "object": "chat.completion",
+      "created": 1765819372,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"text\", \"text\": \"Upload a new customer document here\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1384,
+        "completion_tokens": 24,
+        "total_tokens": 1408
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_DocFilter_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Favorites\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-209",
+      "object": "chat.completion",
+      "created": 1765819380,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"Favorites\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 32,
+        "total_tokens": 1361
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_DocFilter_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Saved Documents\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-942",
+      "object": "chat.completion",
+      "created": 1765819389,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"dropdown\",\n      \"text\": \"Saved Documents\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 33,
+        "total_tokens": 1363
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_CustomerDoc_preview_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Open document\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-913",
+      "object": "chat.completion",
+      "created": 1765819398,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Open document document\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 34,
+        "total_tokens": 1364
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_AppsFilter_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Name\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-405",
+      "object": "chat.completion",
+      "created": 1765819406,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"text\", \"text\": \"Name\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 21,
+        "total_tokens": 1350
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_AppsFilter_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Sort ascending\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-989",
+      "object": "chat.completion",
+      "created": 1765819415,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Sort ascending\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 33,
+        "total_tokens": 1363
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_AppsFilter_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Sort descending\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-86",
+      "object": "chat.completion",
+      "created": 1765819425,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"dropdown\",\n      \"text\": \"Sort\",\n      \"subElements\": [\n        {\n          \"type\": \"option\",\n          \"text\": \"Sort ascending\"\n        },\n        {\n          \"type\": \"option\",\n          \"text\": \"Sort descending\"\n        }\n      ]\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 78,
+        "total_tokens": 1408
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_AppsActions_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Run App\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-427",
+      "object": "chat.completion",
+      "created": 1765819434,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Run App\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 33,
+        "total_tokens": 1414
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_DocActions_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Open\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-699",
+      "object": "chat.completion",
+      "created": 1765819442,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Open\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 19,
+        "total_tokens": 1399
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Screenshare\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-148",
+      "object": "chat.completion",
+      "created": 1765819451,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Screenshare\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\portfolio_Homepage1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “New element\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-325",
+      "object": "chat.completion",
+      "created": 1765819460,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"New element\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 20,
+        "total_tokens": 1401
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_grid_sortby_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Name\"  or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-379",
+      "object": "chat.completion",
+      "created": 1765819468,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"dropdown\", \"text\": \"Name\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 21,
+        "total_tokens": 1350
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_Portfolio_EditName_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “X\" cancel Icon or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-397",
+      "object": "chat.completion",
+      "created": 1765819477,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Cancel\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 32,
+        "total_tokens": 1362
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_profilebutton_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Log out\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-740",
+      "object": "chat.completion",
+      "created": 1765819485,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Log out\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 22,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_search_Portfolio1_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Pass on portfolio\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-552",
+      "object": "chat.completion",
+      "created": 1765819494,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Pass on portfolio\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 21,
+        "total_tokens": 1402
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Homepage\\Homepage_PassPortfolio_selectedData_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Search recipient\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-704",
+      "object": "chat.completion",
+      "created": 1765819503,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Search recipient\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 33,
+        "total_tokens": 1413
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_UploadcustomerDoc2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Home page and i want you analyse the attached screenshot and let me know if you find clickable element “X\" cancel Icon or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-947",
+      "object": "chat.completion",
+      "created": 1765819512,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[{\"type\": \"button\", \"text\": \"Cancel\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 19,
+        "total_tokens": 1400
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_UploadcustomerDoc2_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Upload\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-876",
+      "object": "chat.completion",
+      "created": 1765819521,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Upload\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 32,
+        "total_tokens": 1412
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_CustomerDoc_preview_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Open document\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-638",
+      "object": "chat.completion",
+      "created": 1765819529,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Open document document\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 34,
+        "total_tokens": 1364
+      }
+    }
+  },
+  {
+    "image": "   Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_screenshots_LC5.5.0\\LC5.5.0_Portfolio_Hompage\\Portfolio_Homepage_AppsActions_LC5.5.0.png",
+    "prompt": "Above attached screenshot is an image of a website’s Portfolio Home page and i want you analyse the attached screenshot and let me know if you find clickable element “Run App\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-166",
+      "object": "chat.completion",
+      "created": 1765819538,
+      "model": "llava-7b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Run App\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1381,
+        "completion_tokens": 33,
+        "total_tokens": 1414
+      }
+    }
+  }
+]

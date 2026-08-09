@@ -1,0 +1,3746 @@
+[
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “sp-product-logo“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-790",
+      "object": "chat.completion",
+      "created": 1765838566,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"\",\n      \"selector\": \"div.sp-product-logo\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7242,
+        "completion_tokens": 40,
+        "total_tokens": 7282
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “Sign in to your account“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-678",
+      "object": "chat.completion",
+      "created": 1765838579,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Sign in to your account\",\n      \"selector\": \"h1#kc-page-title\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7244,
+        "completion_tokens": 48,
+        "total_tokens": 7292
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “Username or email“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-183",
+      "object": "chat.completion",
+      "created": 1765838593,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Username or email\",\n      \"selector\": \"input#username\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7242,
+        "completion_tokens": 43,
+        "total_tokens": 7285
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “Password“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-386",
+      "object": "chat.completion",
+      "created": 1765838606,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Password\",\n      \"selector\": \"input[type='password'][name='password']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7240,
+        "completion_tokens": 47,
+        "total_tokens": 7287
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element \"Sign In“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-375",
+      "object": "chat.completion",
+      "created": 1765838619,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Sign In\",\n      \"selector\": \"input[type='submit'][value='Sign In']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7241,
+        "completion_tokens": 49,
+        "total_tokens": 7290
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “show password“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-420",
+      "object": "chat.completion",
+      "created": 1765838633,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"svg\",\n      \"text\": \"show password\",\n      \"selector\": \"svg.sp-show-password-icon\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7241,
+        "completion_tokens": 44,
+        "total_tokens": 7285
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “Legal notice“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-23",
+      "object": "chat.completion",
+      "created": 1765838647,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"a\",\n      \"text\": \"Legal notice\",\n      \"selector\": \"a[target='_blank'][href='https://www.syncpilot.com/en/legal-notice']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7241,
+        "completion_tokens": 58,
+        "total_tokens": 7299
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “Data privacy“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-141",
+      "object": "chat.completion",
+      "created": 1765838660,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"a\",\n      \"text\": \"Data privacy\",\n      \"selector\": \"a[target='_blank'][href='https://www.syncpilot.com/en/priacy']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7241,
+        "completion_tokens": 58,
+        "total_tokens": 7299
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “Gender note“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-105",
+      "object": "chat.completion",
+      "created": 1765838674,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"link\",\n      \"text\": \"Gender note\",\n      \"selector\": \"a[href*='https://www.syncpilot.com/en/company']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7241,
+        "completion_tokens": 53,
+        "total_tokens": 7294
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “Language selection“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-602",
+      "object": "chat.completion",
+      "created": 1765838688,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"dropdown\",\n      \"text\": \"Language selection\",\n      \"selector\": \"#kc-locale\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7241,
+        "completion_tokens": 42,
+        "total_tokens": 7283
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “Deutsch\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-214",
+      "object": "chat.completion",
+      "created": 1765838703,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"a\",\n      \"text\": \"Deutsch\",\n      \"selector\": \"a[href='/auth/realms/syncpilott1/login-actions/authenticate?client_id=lc-user-client&tab_id=hbq-KqPbDP0&execution=c963284d-7cdb-458b-bdca-aa0fa0406a9e&kc_locale=de']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7241,
+        "completion_tokens": 113,
+        "total_tokens": 7354
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “English\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-702",
+      "object": "chat.completion",
+      "created": 1765838717,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"element\",\n      \"text\": \"English\",\n      \"selector\": \"div#kc-current-locale-link\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7240,
+        "completion_tokens": 45,
+        "total_tokens": 7285
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_LoginPage\\LC_LoginPage_Eng_withData_Outer.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s login page and i want you analyse the attached file step by step and let me know if you find clickable element “high-contrast“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-124",
+      "object": "chat.completion",
+      "created": 1765838730,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"svg\",\n      \"text\": \"high-contrast\",\n      \"selector\": \"svg[title='high-contrast']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7242,
+        "completion_tokens": 48,
+        "total_tokens": 7290
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Participants“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-542",
+      "object": "chat.completion",
+      "created": 1765838756,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Participants\",\n      \"selector\": \"div.tab-container:has-text('Participants')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 46,
+        "total_tokens": 13279
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Chat“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-173",
+      "object": "chat.completion",
+      "created": 1765838782,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Chat\",\n      \"selector\": \"button[aria-label='Chat']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 45,
+        "total_tokens": 13278
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Write message here...“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-410",
+      "object": "chat.completion",
+      "created": 1765838808,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Write message here...\",\n      \"selector\": \"input[type='text'][placeholder='Write message here...']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13236,
+        "completion_tokens": 52,
+        "total_tokens": 13288
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Icon-send-message“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-359",
+      "object": "chat.completion",
+      "created": 1765838835,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"icon-send-message\",\n      \"selector\": \"button[aria-label='icon-send-message']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13235,
+        "completion_tokens": 49,
+        "total_tokens": 13284
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Invite“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-188",
+      "object": "chat.completion",
+      "created": 1765838861,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Invite\",\n      \"selector\": \"button[aria-label='Invite participant']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 46,
+        "total_tokens": 13279
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Call all participants“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-776",
+      "object": "chat.completion",
+      "created": 1765838887,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Call all participants\",\n      \"selector\": \"button[aria-label='Call all participants']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13235,
+        "completion_tokens": 49,
+        "total_tokens": 13284
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Imprint“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-142",
+      "object": "chat.completion",
+      "created": 1765838913,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"a\",\n      \"text\": \"Imprint\",\n      \"selector\": \"a.footer-link[href='https://www.google.com']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13234,
+        "completion_tokens": 50,
+        "total_tokens": 13284
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Data privacy“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-266",
+      "object": "chat.completion",
+      "created": 1765838940,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"a\",\n      \"text\": \"Data Privacy\",\n      \"selector\": \"a.footer-link[href='https://www.google.com/data-privacy']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13234,
+        "completion_tokens": 53,
+        "total_tokens": 13287
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Create portfolio“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-245",
+      "object": "chat.completion",
+      "created": 1765838967,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Create portfolio\",\n      \"selector\": \"button[type='button'][class*='btn btn-filled btn-primary text-size-button btn-rounded btn-with-icon'][aria-label='Portfolio.CreatePortfolio']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13234,
+        "completion_tokens": 68,
+        "total_tokens": 13302
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Pass on portfolio“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-91",
+      "object": "chat.completion",
+      "created": 1765838994,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Pass on portfolio\",\n      \"selector\": \"button[aria-label='Pass on portfolio']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13235,
+        "completion_tokens": 49,
+        "total_tokens": 13284
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Archive“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-291",
+      "object": "chat.completion",
+      "created": 1765839021,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Archive\",\n      \"selector\": \"input[type='checkbox'][aria-label='Archive']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 48,
+        "total_tokens": 13281
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Search“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-924",
+      "object": "chat.completion",
+      "created": 1765839047,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Search\",\n      \"selector\": \"input[type='text'][placeholder='Search']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 47,
+        "total_tokens": 13280
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Swap“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-58",
+      "object": "chat.completion",
+      "created": 1765839073,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Swap\",\n      \"selector\": \"button[type='button'][aria-label='Swap']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 48,
+        "total_tokens": 13281
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Switch“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-905",
+      "object": "chat.completion",
+      "created": 1765839100,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Switch\",\n      \"selector\": \"button[aria-label='Switch']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 45,
+        "total_tokens": 13278
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Notification“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-750",
+      "object": "chat.completion",
+      "created": 1765839126,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Notification\",\n      \"selector\": \"button[aria-label='Notification overview']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 46,
+        "total_tokens": 13279
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Icon question“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-402",
+      "object": "chat.completion",
+      "created": 1765839153,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Help page\",\n      \"selector\": \"button[aria-label='Help page']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13234,
+        "completion_tokens": 47,
+        "total_tokens": 13281
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Accessibility“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-247",
+      "object": "chat.completion",
+      "created": 1765839180,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Accessibility\",\n      \"selector\": \"button[aria-label='Accessibility options']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 46,
+        "total_tokens": 13279
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “icon-language“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-304",
+      "object": "chat.completion",
+      "created": 1765839206,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"icon-language\",\n      \"selector\": \"button[aria-label='Language selection']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13234,
+        "completion_tokens": 47,
+        "total_tokens": 13281
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “T7“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-702",
+      "object": "chat.completion",
+      "created": 1765839233,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"T7\",\n      \"selector\": \"div.circle-container .circle\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13234,
+        "completion_tokens": 44,
+        "total_tokens": 13278
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_InviteLink.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Invite page and i want you analyse the attached file step by step and let me know if you find clickable element “Invite participant“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-698",
+      "object": "chat.completion",
+      "created": 1765839266,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Invite\",\n      \"selector\": \"button[type='button'][class*='btn-icon btn-filled btn-primary text-size-button btn-block'][aria-label='Invite participant']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15172,
+        "completion_tokens": 64,
+        "total_tokens": 15236
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_InviteLink.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Invite page and i want you analyse the attached file step by step and let me know if you find clickable element “Automatic join“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-837",
+      "object": "chat.completion",
+      "created": 1765839299,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"Automatic join\",\n      \"selector\": \"input[type='checkbox'][aria-label='Activate automatic joining to let your participants into the session without confirmation.']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15172,
+        "completion_tokens": 60,
+        "total_tokens": 15232
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_InviteLink.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Invite page and i want you analyse the attached file step by step and let me know if you find clickable element “Copy link“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-691",
+      "object": "chat.completion",
+      "created": 1765839332,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Copy link\",\n      \"selector\": \"button[aria-label='Copy and share the link with the people you want to invite to the session.']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15172,
+        "completion_tokens": 60,
+        "total_tokens": 15232
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_InviteLink.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Invite page and i want you analyse the attached file step by step and let me know if you find clickable element “Enter email addresses or phone numbers“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-875",
+      "object": "chat.completion",
+      "created": 1765839365,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Enter email addresses or phone numbers\",\n      \"selector\": \"input[type='text'][placeholder='Enter email addresses or phone numbers']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15176,
+        "completion_tokens": 57,
+        "total_tokens": 15233
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_InviteLink.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Invite page and i want you analyse the attached file step by step and let me know if you find clickable element “Send Invitation“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-161",
+      "object": "chat.completion",
+      "created": 1765839397,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Send invitation\",\n      \"selector\": \"button[aria-label='Send invitation']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15172,
+        "completion_tokens": 47,
+        "total_tokens": 15219
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_InviteLink.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Invite page and i want you analyse the attached file step by step and let me know if you find clickable element “icon-close“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-165",
+      "object": "chat.completion",
+      "created": 1765839429,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Close\",\n      \"selector\": \"button[aria-label='Close dialog']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15172,
+        "completion_tokens": 46,
+        "total_tokens": 15218
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Createportfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s create new portfolio page and i want you analyse the attached file step by step and let me know if you find clickable element “Create new portfolio“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-526",
+      "object": "chat.completion",
+      "created": 1765839459,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Create portfolio\",\n      \"selector\": \"button[type='button'][class*='btn btn-filled btn-primary text-size-button btn-with-icon'][aria-label='Create portfolio']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14027,
+        "completion_tokens": 65,
+        "total_tokens": 14092
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Createportfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s create new portfolio page and i want you analyse the attached file step by step and let me know if you find clickable element “portfolio name“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-993",
+      "object": "chat.completion",
+      "created": 1765839488,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Portfolio name\",\n      \"selector\": \"input[type='text'][aria-label='Portfolio name'][data-test-id='portfolioName']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14026,
+        "completion_tokens": 57,
+        "total_tokens": 14083
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Createportfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s create new portfolio page and i want you analyse the attached file step by step and let me know if you find clickable element “Enter notes here...“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-105",
+      "object": "chat.completion",
+      "created": 1765839518,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"textarea\",\n      \"text\": \"Enter notes here...\",\n      \"selector\": \"textarea[aria-label='Enter notes here...']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14028,
+        "completion_tokens": 50,
+        "total_tokens": 14078
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Createportfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s create new portfolio page and i want you analyse the attached file step by step and let me know if you find clickable element “Cancel“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-711",
+      "object": "chat.completion",
+      "created": 1765839546,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"Cancel\", \"selector\": \"button:contains('Cancel')\"}]}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14025,
+        "completion_tokens": 32,
+        "total_tokens": 14057
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Createportfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s create new portfolio page and i want you analyse the attached file step by step and let me know if you find clickable element “Create portfolio“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-427",
+      "object": "chat.completion",
+      "created": 1765839576,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Create portfolio\",\n      \"selector\": \"button[type='button'][class='btn btn-filled btn-primary text-size-button btn-rounded btn-with-icon'][aria-label='Create portfolio']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14026,
+        "completion_tokens": 66,
+        "total_tokens": 14092
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Createportfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s create new portfolio page and i want you analyse the attached file step by step and let me know if you find clickable element “icon-close“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-103",
+      "object": "chat.completion",
+      "created": 1765839605,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Close\",\n      \"selector\": \"button[aria-label='Close dialog']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14026,
+        "completion_tokens": 46,
+        "total_tokens": 14072
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_NoPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Notification“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-260",
+      "object": "chat.completion",
+      "created": 1765839632,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Notification\",\n      \"selector\": \"button[aria-label='Notification overview']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13233,
+        "completion_tokens": 46,
+        "total_tokens": 13279
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_AccessibilityButton.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “High contrast“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-549",
+      "object": "chat.completion",
+      "created": 1765839663,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"High contrast\",\n      \"selector\": \"div.dropbox-list div:contains('High contrast')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14781,
+        "completion_tokens": 49,
+        "total_tokens": 14830
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_AccessibilityButton.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “text-size-button“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-128",
+      "object": "chat.completion",
+      "created": 1765839696,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"text-size-button\",\n      \"selector\": \"button[type='button'][class*='text-size-button']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14782,
+        "completion_tokens": 52,
+        "total_tokens": 14834
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_AccessibilityButton.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Report barrier“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-825",
+      "object": "chat.completion",
+      "created": 1765839727,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Report barrier\",\n      \"selector\": \"button:contains('Report barrier')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14781,
+        "completion_tokens": 45,
+        "total_tokens": 14826
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_LanguageSelection.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “langauge en\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-587",
+      "object": "chat.completion",
+      "created": 1765839757,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"button\", \"text\": \"EN\", \"selector\": \"//button[@class='btn btn-icon btn-transparent btn-surface-contrast text-size-button btn-square btn-xl']//following-sibling::div[@class='badge-icon-wrapper']//div[@class='badge badge-primary badge-icon-wrapper double-digit']//text()[normalize-space()='EN']\"}]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13855,
+        "completion_tokens": 83,
+        "total_tokens": 13938
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_LanguageSelection.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “language de“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-406",
+      "object": "chat.completion",
+      "created": 1765839785,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"elements\": [{\"type\": \"language\", \"text\": \"de\", \"selector\": \"li[data-test-id='language de']\"}]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 13854,
+        "completion_tokens": 35,
+        "total_tokens": 13889
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_ProfileMenu.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Tester 7\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-862",
+      "object": "chat.completion",
+      "created": 1765839818,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Tester 7\",\n      \"selector\": \"button:contains('Tester 7')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15336,
+        "completion_tokens": 47,
+        "total_tokens": 15383
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_ProfileMenu.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Administration\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-179",
+      "object": "chat.completion",
+      "created": 1765839850,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Administration\",\n      \"selector\": \"button[aria-label='Switch profile']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15334,
+        "completion_tokens": 46,
+        "total_tokens": 15380
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_ProfileMenu.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Switch profile“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-39",
+      "object": "chat.completion",
+      "created": 1765839883,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Switch profile\",\n      \"selector\": \"button[aria-label='Switch profile']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15335,
+        "completion_tokens": 47,
+        "total_tokens": 15382
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_ProfileMenu.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Available“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-696",
+      "object": "chat.completion",
+      "created": 1765839917,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Available\",\n      \"selector\": \"div.atlas-card-item-wrapper.ng-tns-c4097694166-8 li.atlas-list-column span.translate\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15334,
+        "completion_tokens": 68,
+        "total_tokens": 15402
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_ProfileMenu.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Not Available“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-570",
+      "object": "chat.completion",
+      "created": 1765839950,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Not Available\",\n      \"selector\": \"button[aria-label='Not available']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15335,
+        "completion_tokens": 47,
+        "total_tokens": 15382
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_ProfileMenu.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Log out\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-728",
+      "object": "chat.completion",
+      "created": 1765839983,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Log out\",\n      \"selector\": \"button[aria-label='Switch profile']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 15335,
+        "completion_tokens": 47,
+        "total_tokens": 15382
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Status\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-295",
+      "object": "chat.completion",
+      "created": 1765840038,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"table\",\n      \"text\": \"Status\",\n      \"selector\": \"atlas-table-column.status-column-header\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “created on\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-698",
+      "object": "chat.completion",
+      "created": 1765840094,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"table\",\n      \"text\": \"Created on\",\n      \"selector\": \"div.atlas-table-head-wrapper div.atlas-table-column.atlas-table-column-header div.atlas-table-column.atlas-table-column-header\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21842,
+        "completion_tokens": 65,
+        "total_tokens": 21907
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “More Actions\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-727",
+      "object": "chat.completion",
+      "created": 1765840150,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"More actions\",\n      \"selector\": \"button[aria-label='More actions']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21842,
+        "completion_tokens": 47,
+        "total_tokens": 21889
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Open\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Open\",\n      \"selector\": \"button[aria-label='Open']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Details\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Details\",\n      \"selector\": \"button[aria-label='Details']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Edit\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Edit\",\n      \"selector\": \"button[aria-label='Edit']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Delete\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Delete\",\n      \"selector\": \"button[aria-label='Delete']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Pass on portfolio\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Pass on portfolio\",\n      \"selector\": \"button[@aria-label='Pass on portfolio']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio1  created\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"TestPortfolio1 created\",\n      \"selector\": \"div[contains(@class, 'circle') and text()='TestPortfolio1 created']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio2  completed\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"TestPortfolio2 completed\",\n      \"selector\": \"div[contains(@class, 'circle') and text()='TestPortfolio1 created']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio3  manual signature client\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"TestPortfolio3  manual signature client\",\n      \"selector\": \"div[contains(@class, 'circle') and text()='TestPortfolio3 manual signature client']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio4  deferred\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"TestPortfolio4  deferred\",\n      \"selector\": \"div[contains(@class, 'circle') and text()='TestPortfolio4 deferred']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio1\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"TestPortfolio1\",\n      \"selector\": \"div[text()='TestPortfolio1']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio2\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"TestPortfolio2\",\n      \"selector\": \"div[text()='TestPortfolio2']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio3\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"TestPortfolio3\",\n      \"selector\": \"div[text()='TestPortfolio3']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio4\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"TestPortfolio4\",\n      \"selector\": \"div[text()='TestPortfolio4']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Portfolio name\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"Portfolio name\",\n      \"selector\": \"div[text()='Portfolio name']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Status\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"Status\",\n      \"selector\": \"div[text()='Status']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Created on\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"Created on\",\n      \"selector\": \"div[text()='Created on']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Actions\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"div\",\n      \"text\": \"Actions\",\n      \"selector\": \"div[text()='Actions']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PortfolioName_Edit.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Edit portfolio\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Edit portfolio\",\n      \"selector\": \"button:contains('Edit portfolio')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PortfolioName_Edit.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “portfolio name\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"portfolio name\",\n      \"selector\": \"input:contains('Portfolio name')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PortfolioName_Edit.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Cancel\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Cancel\",\n      \"selector\": \"button:contains('Cancel')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PortfolioName_Edit.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Save\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Save\",\n      \"selector\": \"button:contains('save')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PortfolioName_Edit.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Icon-cancel\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"icon-close\",\n      \"selector\": \"button:contains('icon-close')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_ArchiveON_TestPortfolio5_Actions.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio5\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"TestPortfolio5\",\n      \"selector\": \".circle-container .text-truncateable\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_ArchiveON_TestPortfolio5_Actions.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Restore\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Restore\",\n      \"selector\": \".atlas-card-item-wrapper .atlas-list-row .atlas-list-column:last-child\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Guest1_Request.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “clara muller\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"clara muller\",\n      \"selector\": \".pending-member div.pending-username\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Guest1_Request.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “clara muller Accept participant request\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"clara muller Accept participant request\",\n      \"selector\": \".pending-item .text-truncateable-2.text-break.user-select-none\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Guest1_Request.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “clara muller Decline participant request\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"clara muller Decline participant request\",\n      \"selector\": \".pending-item .text-truncateable-2.text-break.user-select-none + .icon-icon-close.icon-icon-transform-none.size-s\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_Guest1_Accepted.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “clara muller Remove participant\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"clara muller Remove participant\",\n      \"selector\": \"//button[text()='clara muller Remove participant']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_Guest1_Accepted.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “clara muller Call\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"clara muller Call\",\n      \"selector\": \"//button[text()='clara muller Call']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Guest1_Request.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “John Dev\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{ no such element found }\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Guest1_Request.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “John Dev Accept participant request\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{ no such element found }\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Guest1_Request.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “John Dev Decline participant request\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{ no such element found }\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_Guest1_Accepted.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “John Dev Remove participant\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{ no such element found }\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_Guest1_Accepted.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “John Dev Call\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{ no such element found }\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_GridON_SortBy.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Sort by\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"radiobutton\",\n      \"text\": \"sort by\",\n      \"selector\": \"atlas-radiobutton[name='table-column' value='label']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_GridON_SortBy.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Name\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"radiobutton\",\n      \"text\": \"Name\",\n      \"selector\": \"atlas-radiobutton[name='table-column' value='label']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_GridON_SortBy.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “status\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"radiobutton\",\n      \"text\": \"status\",\n      \"selector\": \"atlas-radiobutton[name='table-column' value='status']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_GridON_SortBy.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Last update\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"radiobutton\",\n      \"text\": \"Last update\",\n      \"selector\": \"atlas-radiobutton[name='table-column' value='modified']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_GridON_SortBy.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “created on\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"radiobutton\",\n      \"text\": \"created on\",\n      \"selector\": \"atlas-radiobutton[name='table-column' value='created']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_GridON_SortBy.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Sort ascending\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"radiobutton\",\n      \"text\": \"sort ascending\",\n      \"selector\": \"atlas-radiobutton[name='table-column' value='asc']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_GridON_SortBy.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Sort descending\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"radiobutton\",\n      \"text\": \"sort descending\",\n      \"selector\": \"atlas-radiobutton[name='table-column' value='des']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Search recipient\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Search recipient\",\n      \"selector\": \"input[type='text'][placeholder='Search recipient']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “100 Consultant (consultant.pool.100)\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"100 Consultant (consultant.pool.100)\",\n      \"selector\": \".atlas-list .rbtn .rbtn-label[aria-labelledby^='100']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “101 Consultant (consultant.pool.101)\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"101 Consultant (consultant.pool.101)\",\n      \"selector\": \".atlas-list .rbtn .rbtn-label[aria-labelledby^='101']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “102 Consultant (consultant.pool.102)\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"102 Consultant (consultant.pool.102)\",\n      \"selector\": \".atlas-list .rbtn .rbtn-label[aria-labelledby^='102']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Search\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Search\",\n      \"selector\": \"input[type='text'][placeholder='Search']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  }, 
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “All\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"All\",\n      \"selector\": \".checkbox .label-text[aria-label^='Select all portfolios']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  }, 
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio1\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"TestPortfolio1\",\n      \"selector\": \".checkbox .label-text[aria-label^='TestPortfolio1']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },  
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio2\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"TestPortfolio2\",\n      \"selector\": \".checkbox .label-text[aria-label^='TestPortfolio2']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  }, 
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio3\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"checkbox\",\n      \"text\": \"TestPortfolio3\",\n      \"selector\": \".checkbox .label-text[aria-label^='TestPortfolio3']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Cancel\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Cancel\",\n      \"selector\": \".atlas-button\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  }, 
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Transfer\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Transfer\",\n      \"selector\": \".atlas-button\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  }, 
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PassOnPortfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “icon-close\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-389",
+      "object": "chat.completion",
+      "created": 1765840205,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"icon-close\",\n      \"selector\": \".atlas-button\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21841,
+        "completion_tokens": 45,
+        "total_tokens": 21886
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_Createportfolio.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s create new portfolio page and i want you analyse the attached file step by step and let me know if you find clickable element “Enter notes here...“ or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-167",
+      "object": "chat.completion",
+      "created": 1765845094,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"textarea\",\n      \"text\": \"Enter notes here...\",\n      \"selector\": \"textarea[aria-label='Enter notes here...']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 14028,
+        "completion_tokens": 50,
+        "total_tokens": 14078
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PortfolioName_Edit.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “Save\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-101",
+      "object": "chat.completion",
+      "created": 1765845149,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Save\",\n      \"selector\": \"button[type='button'][class*='btn-filled btn-primary text-size-button btn-with-icon'][aria-label*='Save']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21214,
+        "completion_tokens": 63,
+        "total_tokens": 21277
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_PortfolioName_Edit.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “icon-cancel\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-210",
+      "object": "chat.completion",
+      "created": 1765845201,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Close\",\n      \"selector\": \"button[type='button'][aria-label='Close dialog']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21215,
+        "completion_tokens": 49,
+        "total_tokens": 21264
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio1  created\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-884",
+      "object": "chat.completion",
+      "created": 1765845256,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n[\n    {\n        \"type\": \"element\",\n        \"text\": \"TestPortfolio1\",\n        \"selector\": \"div.circle-container div.circle, span.text-truncateable-2.text-break.user-select-none\"\n    }\n]\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21845,
+        "completion_tokens": 51,
+        "total_tokens": 21896
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio2  completed\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-980",
+      "object": "chat.completion",
+      "created": 1765845312,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"table\",\n      \"text\": \"TestPortfolio2  completed\",\n      \"selector\": \"div.atlas-table-row div.atlas-table-column[data-test-id='portfolioState']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21845,
+        "completion_tokens": 59,
+        "total_tokens": 21904
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio2  Restored\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-888",
+      "object": "chat.completion",
+      "created": 1765845368,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"table-row\",\n      \"text\": \"TestPortfolio2\",\n      \"selector\": \"div[data-test-id^='portfolio'] div[data-test-id^='portfolioInitial'] span.text-truncateable-2.text-break.user-select-none\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21846,
+        "completion_tokens": 70,
+        "total_tokens": 21916
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio3  manual signature client\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-755",
+      "object": "chat.completion",
+      "created": 1765845425,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"TestPortfolio3  manual signature client\",\n      \"selector\": \"div.atlas-card-item-wrapper.ng-tns-c4097694166-13\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21847,
+        "completion_tokens": 68,
+        "total_tokens": 21915
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_HomePage_Preprocessed\\LC_Homepage_EN_TestPortfolio1_content.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s Home page and i want you analyse the attached file step by step and let me know if you find clickable element “TestPortfolio4  deferred\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-320",
+      "object": "chat.completion",
+      "created": 1765845481,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"table\",\n      \"text\": \"TestPortfolio4\",\n      \"selector\": \"div.atlas-card-item-wrapper.ng-tns-c4097694166-14\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 21845,
+        "completion_tokens": 64,
+        "total_tokens": 21909
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Screenshare\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-759",
+      "object": "chat.completion",
+      "created": 1765845554,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"table-row\",\n      \"text\": \"Screenshare\",\n      \"selector\": \"atlas-table-row.atlas-table-row.thread-component-lc-screenshare\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25944,
+        "completion_tokens": 55,
+        "total_tokens": 25999
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Sending Email\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-632",
+      "object": "chat.completion",
+      "created": 1765845629,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"Clickable\",\n      \"text\": \"Sending Email\",\n      \"selector\": \"div.grid-item:nth-child(2) div.thread-component-lc-doc-send-mail-view div.thread-list-icon\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25944,
+        "completion_tokens": 60,
+        "total_tokens": 26004
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Share Documents\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-276",
+      "object": "chat.completion",
+      "created": 1765845701,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Share Documents\",\n      \"selector\": \"button[type='button'][aria-label='Share documents']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25944,
+        "completion_tokens": 50,
+        "total_tokens": 25994
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Slideshow\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-172",
+      "object": "chat.completion",
+      "created": 1765845773,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"table-row\",\n      \"text\": \"Slideshow\",\n      \"selector\": \"div.thread-component-lc-slideshow\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25944,
+        "completion_tokens": 47,
+        "total_tokens": 25991
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Tickets\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-403",
+      "object": "chat.completion",
+      "created": 1765845846,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"table-row\",\n      \"text\": \"Tickets\",\n      \"selector\": \"atlas-table-row[role='row'][aria-rowindex='5']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25943,
+        "completion_tokens": 54,
+        "total_tokens": 25997
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “VideoPlayer\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-856",
+      "object": "chat.completion",
+      "created": 1765845918,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"VideoPlayer\",\n      \"text\": \"Videoplayer\",\n      \"selector\": \"div.thread-component-lc-videoplayer\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25944,
+        "completion_tokens": 49,
+        "total_tokens": 25993
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Whiteboard\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-847",
+      "object": "chat.completion",
+      "created": 1765845990,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"Clickable\",\n      \"text\": \"Whiteboard\",\n      \"selector\": \"div.thread-component-lc-whiteboard\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25944,
+        "completion_tokens": 46,
+        "total_tokens": 25990
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “New element\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-524",
+      "object": "chat.completion",
+      "created": 1765846064,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"New element\",\n      \"selector\": \"button[type='button'][class*='btn btn-icon btn-transparent btn-primary text-size-button btn-xl'][aria-label*='New element']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25944,
+        "completion_tokens": 67,
+        "total_tokens": 26011
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “share documents\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-439",
+      "object": "chat.completion",
+      "created": 1765846137,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Share documents\",\n      \"selector\": \"button[type='button'][aria-label='Share documents']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25944,
+        "completion_tokens": 50,
+        "total_tokens": 25994
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Testdocument_one_page\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-13",
+      "object": "chat.completion",
+      "created": 1765846210,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"Clickable\",\n      \"text\": \"Testdocument_one_page\",\n      \"selector\": \"div.focus-framework span.text-truncateable-2.text-break.text-asc60.user-select-none\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25946,
+        "completion_tokens": 61,
+        "total_tokens": 26007
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Nov\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-438",
+      "object": "chat.completion",
+      "created": 1765846282,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"Nov\",\n      \"selector\": \"div:has-text('Nov')\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25943,
+        "completion_tokens": 44,
+        "total_tokens": 25987
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Dec\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-28",
+      "object": "chat.completion",
+      "created": 1765846354,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"Clickable\",\n      \"text\": \"Dec\",\n      \"selector\": \"atlas-icon[name='icon-document']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25943,
+        "completion_tokens": 46,
+        "total_tokens": 25989
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Testdocument_multi_page\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-599",
+      "object": "chat.completion",
+      "created": 1765846430,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"element\",\n      \"text\": \"Testdocument_multi_page\",\n      \"selector\": \"atlas-icon size=\\\"l\\\" class=\\\"mr-2 thread-list-icon flex-shrink-0 icon icon-app-whiteboard icon-transform-none size-l\\\" _nghost-ng-c1795398280=\\\"\\\"\",\n      \"found\": true\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25946,
+        "completion_tokens": 94,
+        "total_tokens": 26040
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomepage_UploadDoc_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Browse Files\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Browse Files\",\n      \"selector\": \"button[type='button'][class='btn btn-filled btn-primary text-size-button']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomepage_UploadDoc_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Cancel\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Cancel\",\n      \"selector\": \"button.btn.btn-outline.btn-surface-contrast\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  },  
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomepage_UploadDoc_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Upload\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"upload\",\n      \"selector\": \"input[type='file']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  },  
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomepage_UploadDoc_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “icon-close\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"icon-close\",\n      \"selector\": \"button.btn.btn-outline.btn-surface-contrast\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  },  
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomepage_UploadDoc_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “upload a new customer document\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"button\",\n      \"text\": \"Upload a new customer document\",\n      \"selector\": \"button[type='button'][aria-label='Upload customer document']\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  }, 
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_DocFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Favorites\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"clikable\",\n      \"text\": \"Favorites\",\n      \"selector\": \".fav-column\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  },  
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_DocFilter_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Saved Documenets\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"clikable\",\n      \"text\": \"Saved Documenets\",\n      \"selector\": \".ng-star-inserted > .card-content\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LCPortfolioHomePage_DocActions_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Open\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"clikable\",\n      \"text\": \"Saved Documenets\",\n      \"selector\": \".ng-star-inserted > .card-content\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  }, 
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilterSet_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “Name\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"clikable\",\n      \"text\": \"Saved Documenets\",\n      \"selector\": \".ng-star-inserted > .card-content\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  },
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilterSet_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “sort ascending\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"clikable\",\n      \"text\": \"sort ascending\",\n      \"selector\": \".ng-star-inserted > .card-content\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  }, 
+  {
+    "html": "  Master Thesis Project\\qa_master_thesis_finetuning_ai\\Dataset_Live_DOM_LC5.5.0\\LC_PortfolioPage_Preprocessed\\LC_PortfolioHomePage_AppFilterSet_outerHTML.html",
+    "prompt": "Above i have attached the outerHTML file of an website’s PortfolioHome page and i want you analyse the attached file step by step and let me know if you find clickable element “sort descending\" or not? if yes, Respond only in the following JSON format: {\"\"elements\"\": [{\"\"type\"\": \"\"...\"\", \"\"text\"\": \"\"...\"\", \"\"selector\"\": \"\"...\"\"}]}, if not found reply with \"no such element found\".",
+    "output": {
+      "id": "chatcmpl-834",
+      "object": "chat.completion",
+      "created": 1765846504,
+      "model": "llama3.2-vision-11b-cpu",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"elements\": [\n    {\n      \"type\": \"clikable\",\n      \"text\": \"sort descending\",\n      \"selector\": \".ng-star-inserted > .card-content\"\n    }\n  ]\n}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 26240,
+        "completion_tokens": 55,
+        "total_tokens": 26295
+      }
+    }
+  }                
+]
