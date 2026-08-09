@@ -169,24 +169,7 @@ Establish a baseline without fine-tuning or retrieval.
 
 ### Architecture
 
-![KubeAI Inference Architecture](docs/architecture/kubeai-inference.png)
-
-```text
-Screenshot / OuterHTML
-          │
-          ▼
-        KubeAI
-          │
-     Inference API
-          │
-   ┌──────┼──────┐
-   ▼      ▼      ▼
- Qwen   LLaVA  LLaMA
-   │      │      │
-   └──────┼──────┘
-          ▼
-   Structured JSON
-```
+![KubeAI Inference Architecture](Final%20Project/Codebase/docs/KubeAI%20Inference.png)
 
 ### Technology
 
@@ -217,7 +200,7 @@ Determine whether retrieved enterprise UI context can improve model performance 
 
 ### Architecture
 
-![Two-Phase RAG Architecture](docs/architecture/rag-workflow.png)
+![Two-Phase RAG Architecture](Final%20Project/Codebase/docs/Workflow%20Architecture%20of%20RAG.png)
 
 ### Phase 1 — Offline Indexing
 
@@ -283,27 +266,7 @@ Investigate whether task-specific fine-tuning can improve UI detection while red
 
 ### Architecture
 
-![PPFT Architecture](docs/architecture/ppft-qwen2.5vl-3b.png)
-
-```text
-Raw Enterprise HTML
-        ↓
-HTML Preprocessing
-        ↓
-Element Extraction
-        ↓
-Data Sanitization
-        ↓
-Sanitized Dataset
-        ↓
-Qwen 2.5 VL 3B
-        ↓
-PEFT + LoRA
-        ↓
-Task-Specific Adapter
-        ↓
-Fine-Tuned Model
-```
+![PPFT Architecture](Final%20Project/Codebase/docs/PPFT%20Qwen%202.5%20vl%203B.png)
 
 ### Data Sanitization
 
